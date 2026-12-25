@@ -1,0 +1,9 @@
+[submodule "avif"]
+	path = avif
+	url = https://github.com/Sputchik/avif_winexplorer.git
+[submodule "heic"]
+	path = heic
+	url = https://github.com/Sputchik/heic_winexplorer.git
+[submodule "jxl"]
+	path = jxl
+	url = https://github.com/Sputchik/jxl_winexplorer.git
