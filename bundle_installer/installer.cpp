@@ -19,6 +19,7 @@ static const Provider PROVIDERS[] = {
     { 101, L"AvifThumb.dll", L"{B7A41C69-7788-4660-84E3-8E50C0A1B2C1}", L"AVIF Thumbnail Provider",    { L".avif", nullptr } },
     { 102, L"HEICThumb.dll", L"{B7A41C69-7788-4660-84E3-8E50C0A1B2C2}", L"HEIC Thumbnail Provider",    { L".heic", L".heif" } },
     { 103, L"JxlThumb.dll",  L"{B7A41C69-7788-4660-84E3-8E50C0A1B2C3}", L"JPEG XL Thumbnail Provider", { L".jxl", nullptr } },
+    { 104, L"WebpThumb.dll",  L"{B7A41C69-7788-4660-84E3-8E50C0A1B2C4}", L"WebP Thumbnail Provider", { L".webp", nullptr } },
 };
 
 static int Fail(const wchar_t* what) {
